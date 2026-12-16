@@ -1,0 +1,12 @@
+name: heimdall
+description: >-
+  HTTP file upload guarded by RFC 9421 HTTP Message Signatures,
+  verified against sshd's authorized_keys. Named for Heimdall,
+  watchman of the Bifrost.
+version: 0.1.0
+environment:
+  sdk: ^3.0.0
+dependencies:
+  pointycastle: ^4.0.0
+executables:
+  hd: hd
