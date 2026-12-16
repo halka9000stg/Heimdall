@@ -1,5 +1,5 @@
 import 'dart:typed_data';
-import 'package:heimdall_srv/src/ed25519.dart';
+import 'package:heimdall_srv/ed25519.dart';
 
 Uint8List hex(String s) => Uint8List.fromList([
       for (var i = 0; i < s.length; i += 2)

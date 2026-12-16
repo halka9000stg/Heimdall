@@ -3,7 +3,7 @@ description: >-
   HTTP file upload guarded by RFC 9421 HTTP Message Signatures,
   verified against sshd's authorized_keys. Named for Heimdall,
   watchman of the Bifrost.
-version: 0.1.1
+version: 0.1.2
 repository: https://github.com/halka9000stg/Heimdall
 environment:
   sdk: ^3.0.0

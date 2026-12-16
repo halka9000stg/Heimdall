@@ -1,3 +1,3 @@
-export 'src/ed25519.dart';
-export 'src/keys.dart';
-export 'src/signature.dart';
+export 'ed25519.dart';
+export 'keys.dart';
+export 'signature.dart';
