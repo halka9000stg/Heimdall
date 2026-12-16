@@ -4,6 +4,7 @@ description: >-
   verified against sshd's authorized_keys. Named for Heimdall,
   watchman of the Bifrost.
 version: 0.1.0
+repository: https://github.com/halka9000stg/Heimdall
 environment:
   sdk: ^3.0.0
 dependencies:

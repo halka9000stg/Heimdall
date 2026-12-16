@@ -21,7 +21,7 @@ Client (signs with an unencrypted OpenSSH Ed25519 private key):
 
 The remote path is the URL path. Example:
 
-    hd put http://100.85.75.36:8004/Code/Lastiore/lib/core.base.dart \
+    hd put http://<host>:8004/Code/Lastiore/lib/core.base.dart \
         lib/core.base.dart
 
 ## Authentication profile
