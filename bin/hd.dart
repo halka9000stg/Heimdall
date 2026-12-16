@@ -9,8 +9,8 @@
 import 'dart:io';
 import 'dart:typed_data';
 
-import 'package:heimdall/src/keys.dart';
-import 'package:heimdall/src/signature.dart';
+import 'package:heimdall_srv/src/keys.dart';
+import 'package:heimdall_srv/src/signature.dart';
 
 String get _home => Platform.environment['HOME']!;
 

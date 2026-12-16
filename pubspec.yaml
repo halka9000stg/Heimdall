@@ -1,4 +1,4 @@
-name: heimdall
+name: heimdall_srv
 description: >-
   HTTP file upload guarded by RFC 9421 HTTP Message Signatures,
   verified against sshd's authorized_keys. Named for Heimdall,
