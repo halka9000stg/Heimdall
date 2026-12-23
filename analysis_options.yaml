@@ -1,0 +1,8 @@
+include: package:lints/recommended.yaml
+
+linter:
+  rules:
+    # Cocopha [FNC03]: double quotes mandatory, single prohibited.
+    prefer_double_quotes: true
+    # Cocopha [ANN03]: `this` access must be written explicitly.
+    unnecessary_this: false
